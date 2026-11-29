@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.14 on linux)" generated="2026-11-29T13:00:34.022518" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/workspace/scratch/c0905a3802aa/desafio-saucedemo/tests">
+<suite id="s1-s1" name="Saucedemo" source="/workspace/scratch/c0905a3802aa/desafio-saucedemo/tests/saucedemo.robot">
+<test id="s1-s1-t1" name="Login com sucesso" line="16">
+<kw name="Abrir Sauce Demo" owner="SauceDemo" type="SETUP">
+<arg>${BASE_URL}</arg>
+<arg>${HEADLESS}</arg>
+<status status="PASS" start="2026-11-29T13:00:34.077006" elapsed="6.895928"/>
+</kw>
+<kw name="Fazer login" owner="SauceDemo">
+<arg>${USUARIO_VALIDO}</arg>
+<arg>${SENHA_VALIDA}</arg>
+<status status="PASS" start="2026-11-29T13:00:40.973204" elapsed="0.091259"/>
+</kw>
+<kw name="Validar página de produtos" owner="SauceDemo">
+<arg>${BASE_URL}</arg>
+<status status="PASS" start="2026-11-29T13:00:41.064681" elapsed="0.117184"/>
+</kw>
+<kw name="Fechar navegador" owner="SauceDemo" type="TEARDOWN">
+<status status="PASS" start="2026-11-29T13:00:41.182102" elapsed="0.021900"/>
+</kw>
+<status status="PASS" start="2026-11-29T13:00:34.076386" elapsed="7.127694"/>
+</test>
+<test id="s1-s1-t2" name="Login inválido" line="20">
+<kw name="Abrir Sauce Demo" owner="SauceDemo" type="SETUP">
+<arg>${BASE_URL}</arg>
+<arg>${HEADLESS}</arg>
+<status status="PASS" start="2026-11-29T13:00:41.204807" elapsed="5.207291"/>
+</kw>
+<kw name="Fazer login" owner="SauceDemo">
+<arg>usuario_invalido</arg>
+<arg>senha_invalida</arg>
+<status status="PASS" start="2026-11-29T13:00:46.412276" elapsed="0.092837"/>
+</kw>
+<kw name="Validar erro de login" owner="SauceDemo">
+<arg>${ERRO_LOGIN}</arg>
+<status status="PASS" start="2026-11-29T13:00:46.505266" elapsed="0.007458"/>
+</kw>
+<kw name="Fechar navegador" owner="SauceDemo" type="TEARDOWN">
+<status status="PASS" start="2026-11-29T13:00:46.512927" elapsed="0.024618"/>
+</kw>
+<status status="PASS" start="2026-11-29T13:00:41.204371" elapsed="5.333271"/>
+</test>
+<test id="s1-s1-t3" name="Adição de produto ao carrinho" line="24">
+<kw name="Abrir Sauce Demo" owner="SauceDemo" type="SETUP">
+<arg>${BASE_URL}</arg>
+<arg>${HEADLESS}</arg>
+<status status="PASS" start="2026-11-29T13:00:46.538162" elapsed="4.824525"/>
+</kw>
+<kw name="Fazer login" owner="SauceDemo">
+<arg>${USUARIO_VALIDO}</arg>
+<arg>${SENHA_VALIDA}</arg>
+<status status="PASS" start="2026-11-29T13:00:51.362865" elapsed="0.084311"/>
+</kw>
+<kw name="Adicionar produto ao carrinho" owner="SauceDemo">
+<arg>${PRODUTO}</arg>
+<status status="PASS" start="2026-11-29T13:00:51.447373" elapsed="0.081372"/>
+</kw>
+<kw name="Abrir carrinho" owner="SauceDemo">
+<status status="PASS" start="2026-11-29T13:00:51.528932" elapsed="0.031928"/>
+</kw>
+<kw name="Validar produto no carrinho" owner="SauceDemo">
+<arg>${PRODUTO}</arg>
+<status status="PASS" start="2026-11-29T13:00:51.561018" elapsed="0.115667"/>
+</kw>
+<kw name="Fechar navegador" owner="SauceDemo" type="TEARDOWN">
+<status status="PASS" start="2026-11-29T13:00:51.676929" elapsed="0.025030"/>
+</kw>
+<status status="PASS" start="2026-11-29T13:00:46.537882" elapsed="5.164148"/>
+</test>
+<test id="s1-s1-t4" name="Logout" line="30">
+<kw name="Abrir Sauce Demo" owner="SauceDemo" type="SETUP">
+<arg>${BASE_URL}</arg>
+<arg>${HEADLESS}</arg>
+<status status="PASS" start="2026-11-29T13:00:51.702488" elapsed="4.748000"/>
+</kw>
+<kw name="Fazer login" owner="SauceDemo">
+<arg>${USUARIO_VALIDO}</arg>
+<arg>${SENHA_VALIDA}</arg>
+<status status="PASS" start="2026-11-29T13:00:56.450690" elapsed="0.079724"/>
+</kw>
+<kw name="Fazer logout" owner="SauceDemo">
+<status status="PASS" start="2026-11-29T13:00:56.530614" elapsed="0.980066"/>
+</kw>
+<kw name="Validar tela de login" owner="SauceDemo">
+<arg>${BASE_URL}</arg>
+<status status="PASS" start="2026-11-29T13:00:57.510843" elapsed="0.116067"/>
+</kw>
+<kw name="Fechar navegador" owner="SauceDemo" type="TEARDOWN">
+<status status="PASS" start="2026-11-29T13:00:57.627129" elapsed="0.023197"/>
+</kw>
+<status status="PASS" start="2026-11-29T13:00:51.702258" elapsed="5.948140"/>
+</test>
+<doc>Fluxos de login, carrinho e logout no Sauce Demo.</doc>
+<status status="PASS" start="2026-11-29T13:00:34.041009" elapsed="23.609877"/>
+</suite>
+<status status="PASS" start="2026-11-29T13:00:34.023064" elapsed="23.628124"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="4" fail="0" skip="0">Tests</stat>
+<stat name="Saucedemo" id="s1-s1" pass="4" fail="0" skip="0">Tests.Saucedemo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
